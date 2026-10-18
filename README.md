@@ -19,7 +19,7 @@ What to add, and where in the policy, for common changes:
 | **AI photo recognition (V2)** — sends a watch photo to the developer's Azure Function → Anthropic (Claude) | A new "AI Watch Recognition" section: photo + chosen specs leave the device, sent to the proxy and to Anthropic for analysis, **not used for model training**, retention details. (BYO-API-key mode: state the photo goes directly to the user's chosen provider under that provider's policy.) |
 | **Any analytics / crash reporting SDK** | A "Analytics" section naming the SDK + what it collects; and flip the App Store "App Privacy" label to match (Apple auto-rejects mismatches). |
 | **Accounts / login / cloud backend** | A section on what account data is stored and where. |
-| **New third-party network service** (beyond Apple WeatherKit and Apple Maps) | Add it to the "Third-party services" list with a link to its policy. |
+| **New third-party network service** (beyond MET Norway weather) | Add it to the "Third-party services" list with a link to its policy. |
 | **New on-device permission** (e.g. Camera, Contacts) | State what it's used for and that data stays on-device unless otherwise noted. |
 | **Purchases / subscriptions** | Note that purchases are handled by Apple; the developer doesn't receive payment details. |
 
