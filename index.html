@@ -14,10 +14,16 @@
   h1{ font-size:30px; margin:0 0 4px; }
   .eff{ color:var(--dim); font-size:14px; margin:0 0 28px; }
   h2{ font-size:18px; margin:30px 0 8px; }
+  h3{ font-size:16px; margin:20px 0 6px; }
   p{ margin:0 0 14px; }
+  ul{ margin:0 0 14px; padding-left:22px; }
+  li{ margin:0 0 6px; }
   a{ color:var(--gold); }
   .lead{ font-size:17px; }
   .rule{ height:1px; background:var(--line); border:0; margin:28px 0; }
+  table{ border-collapse:collapse; width:100%; margin:0 0 14px; font-size:15px; }
+  th,td{ text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th{ color:var(--dim); font-weight:600; }
   footer{ color:var(--dim); font-size:13px; margin-top:36px; }
   strong{ color:var(--ink); }
 </style>
@@ -25,53 +31,204 @@
 <body>
 <main>
   <h1>WristMarks - Privacy Policy</h1>
-  <p class="eff">Effective: 18 October 2026</p>
+  <p class="eff">Effective: 29 December 2026 - applies to WristMarks 2.0 and later. AI Watch Scan and scan packs arrive with version 2.0; if your version of the app does not have them yet, those sections do not apply to you.</p>
 
-  <p class="lead">WristMarks is a personal watch-collection tracker. Your collection stays <strong>on your device</strong>.
-  We have no servers that store your data, no user accounts, no ads, no analytics, no tracking, and we never sell or share your information.</p>
+  <p class="lead">WristMarks is a personal watch-collection tracker. Your collection stays <strong>on your device</strong>,
+  or in your own private iCloud if you turn sync on. There are no user accounts, no ads, no analytics and no tracking,
+  and we never sell your information.</p>
+
+  <p>Three optional features send something off your device. None of them does so until you turn it on or use it:</p>
+  <ul>
+    <li><strong>Weather</strong> - once you allow location, an approximate location goes to a weather service.</li>
+    <li><strong>AI Watch Scan</strong> - the one photo you scan goes to an AI service that reads the watch.</li>
+    <li><strong>Scan packs</strong> - once you buy a pack, the purchase is recorded on our server so your scans can be counted.</li>
+  </ul>
+  <p>Each is described below.</p>
 
   <hr class="rule">
 
+  <h2>Who is responsible</h2>
+  <p>WristMarks is made by Tsvyatko Bikov, an individual developer based in Bulgaria (European Union), who is the
+  data controller for the processing described here. Contact:
+  <a href="mailto:tsvyatkobikov@gmail.com">tsvyatkobikov@gmail.com</a>.</p>
+
   <h2>What you create stays yours</h2>
-  <p>Watch details, photos, wear logs, notes, ratings, and service records are stored locally on your device. If you enable
-  <strong>iCloud Sync</strong> (off by default), this data syncs through <em>your own</em> private Apple iCloud database so it
-  appears on your other devices signed into the same Apple Account. The developer cannot access that database. Turn sync off and
-  WristMarks keeps your collection on the device only. Apple's handling of iCloud data is governed by
+  <p>Watch details, photos, wear logs, notes, ratings, service records and saved scans (Lookups) are stored locally on your
+  device. If you enable <strong>iCloud Sync</strong> (off by default), this data syncs through <em>your own</em> private Apple
+  iCloud database so it appears on your other devices signed into the same Apple Account. The developer cannot access that
+  database. Turn sync off and WristMarks keeps your collection on the device only. Apple's handling of iCloud data is governed by
   <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+
+  <h2>AI Watch Scan (optional)</h2>
+  <p>AI Watch Scan reads a watch from a photo and fills in its details (brand, model, reference, specifications). Nothing is
+  sent until you start a scan, and the app asks for your permission before your first one.</p>
+
+  <h3>What is sent</h3>
+  <p>Only the <strong>one photo</strong> you take or choose for that scan. If you start a scan from a watch already in your
+  collection, it is that watch's main photo. The app first reduces it in size (longest side at
+  most 1,568 pixels) and re-encodes it, which removes location and camera details stored in the original file. The rest of
+  your collection, your other photos, your location and your contacts are not sent. Please scan photos of watches only, and
+  avoid photos that show people's faces or documents.</p>
+
+  <h3>Where it goes</h3>
+  <p>There are two ways to scan. You choose in <strong>Settings → AI Watch Scan → AI Provider</strong>. There are two so
+  that you can decide who handles your photo: most people want to scan with no setup, and some already have their own
+  Anthropic account and prefer their photos to go straight there.</p>
+  <ul>
+    <li><strong>WristMarks AI (scan packs).</strong> The photo goes to the WristMarks server, hosted on Microsoft Azure in the
+    European Union (Netherlands), together with a random scan number and your wallet ID (see "Scan packs" below). The server
+    adds the WristMarks watch-identification method - written instructions on how to read a dial, case, movement and
+    reference, which contain nothing about you - passes the photo to Anthropic, the company that makes the Claude AI models,
+    and returns the answer to your iPhone.</li>
+    <li><strong>Your own Anthropic key.</strong> The photo goes directly from your iPhone to Anthropic, under your own agreement
+    with Anthropic. It never reaches the WristMarks server. Your key is stored only in this device's Keychain and is sent only to
+    Anthropic. You can remove it on the same screen. If no key is saved, WristMarks AI is used. This route uses a shorter,
+    general instruction instead of the WristMarks method, so its results can differ.</li>
+  </ul>
+  <p>On both routes Anthropic's AI may run web searches to confirm specifications. These searches are made of words, such as
+  the brand and model name it recognised, and are carried out by Anthropic's search providers.</p>
+
+  <h3>What is kept</h3>
+  <ul>
+    <li><strong>The WristMarks server does not store your photo.</strong> It holds it only while the scan runs.</li>
+    <li>The server keeps a <strong>record of the scan</strong> - its number, time, outcome and the watch details that were
+    read - for 7 days, so a scan that was interrupted can still be delivered to you. After that it is deleted automatically.</li>
+    <li><strong>Anthropic</strong> processes the photo to produce the answer. Anthropic does not use it to train its models,
+    and deletes it within 30 days. The exception is content its safety systems flag as breaking its usage policies, which it
+    may keep for up to 2 years. See Anthropic's own pages on
+    <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">retention</a> and
+    <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">training</a>.</li>
+    <li><strong>On your iPhone</strong>, the result becomes a watch in your collection or a saved scan (Lookup), together with
+    the photo. You can delete these at any time. While a scan paid from a pack is running or waiting for you, the app also
+    keeps a copy of its photo on the device, so the result can be shown again after an interruption. The copy is removed when
+    you keep or discard the result, and after 7 days at the latest.</li>
+  </ul>
+
+  <h3>Withdrawing your permission</h3>
+  <p>Use <strong>Settings → AI Watch Scan → Withdraw AI Consent</strong> (shown once you have given permission). The app will
+  ask again before any further scan. You can also switch AI Watch Scan off altogether on the same screen. Withdrawing does not
+  undo scans already made.</p>
+
+  <h3>Accuracy</h3>
+  <p>AI can be wrong, and we do not claim that scans are 100% accurate on either route. A scan can misread a brand, model,
+  reference, year or material, and it cannot tell you whether a watch is genuine. Treat a scan as a starting point and check
+  the details before you rely on them. Every field can be corrected in the app.</p>
+
+  <h2>Scan packs and your wallet</h2>
+  <p>Scan packs are bought through Apple's in-app purchase. <strong>We never receive your name, email address, Apple Account
+  or payment details.</strong></p>
+  <p>Because WristMarks has no accounts, the app creates a random <strong>wallet ID</strong> the first time you buy a pack.
+  It contains nothing about you. It is stored in your iCloud Keychain, so your scans are available on your other devices and
+  after you reinstall the app. If you never buy a pack, no wallet exists and nothing is sent to the WristMarks server.</p>
+  <p>Once you have a wallet, its ID is sent to the WristMarks server when you scan and when you buy a pack. The app also sends
+  it on its own to keep your balance up to date: when the app opens, when you open the scan, Lookups or Settings screens, and
+  to finish a purchase or a scan that was interrupted. The wallet ID is attached to your purchase at Apple, so that Apple's
+  proof of purchase, and any later refund, can be matched to the right wallet.</p>
+  <p>The WristMarks server keeps:</p>
+  <ul>
+    <li>per wallet: the wallet ID, its scan balance, the number of scans used, any scans owed after a refund, and daily
+    counters (how many scans were given back or failed that day);</li>
+    <li>for each pack: Apple's transaction ID, the pack size, the time, and whether it was credited or refunded;</li>
+    <li>for each scan, for 7 days: the record described above.</li>
+  </ul>
+  <p>To credit a pack, the app sends Apple's signed proof of purchase to the server. It also states the App Store country,
+  price and currency; the server checks it and keeps only the items listed above. Apple sends our server a notice when a pack
+  is bought or refunded. Scans do not expire, so wallet and purchase records are kept for as long as the wallet may still be
+  used, and are deleted when you ask (see "Your rights"). Refunds are requested from Apple at
+  <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
+
+  <h2>Server logs</h2>
+  <p>The WristMarks server writes technical logs so that faults and misuse can be found: the time of a request, the scan
+  number, whether the scan was counted, technical figures about the AI's answer, and for purchases Apple's transaction ID and
+  the pack. Logs do not contain your photo, your wallet ID or your IP address. The address is discarded by the hosting
+  service, which records only the approximate place it points to (city and country). A scan number or transaction ID in a log
+  can be matched to a wallet through the records described above. Logs are kept for up to 90 days.</p>
 
   <h2>Location (optional)</h2>
   <p>If you allow it, WristMarks uses your approximate location <em>solely</em> to show local weather that helps you pick a watch.
   The app rounds your coordinates to about 1 km and sends them to the Norwegian Meteorological Institute's public forecast service
-  (<a href="https://api.met.no/">MET Norway</a>) to retrieve the forecast. Nothing else accompanies the request - no account,
-  device identifier, or collection information - and we never store your location. MET Norway may keep standard server logs as
-  described in its <a href="https://api.met.no/doc/TermsOfService">terms</a>. You can deny or disable location at any time;
-  the app works without it. Weather data is provided by MET Norway under the
+  (<a href="https://api.met.no/">MET Norway</a>) to retrieve the forecast. As that service requires, the request names the app
+  and its version. No account, device identifier or collection information is sent, and we never store your location.
+  MET Norway may keep standard server logs as described in its <a href="https://api.met.no/doc/TermsOfService">terms</a>.
+  You can deny or disable location at any time; the app works without it. Weather data is provided by MET Norway under the
   <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> licence.</p>
 
-  <h2>Notifications</h2>
+  <h2>Camera and photos</h2>
+  <p>The camera is used only when you choose to photograph a watch or a document. Photos from your library are chosen through
+  Apple's system photo picker, so the app sees only the photos you pick. Photos you add are stored within the app's data (and
+  your iCloud if sync is on). They are not sent anywhere else, except the one photo you scan with AI Watch Scan, as described above.</p>
+
+  <h2>Calendar (optional)</h2>
+  <p>If you allow it, WristMarks adds, updates and removes its own service reminders in your calendar. To find its own
+  entries it reads the events within a few days of a reminder's date. This happens on your device; the app does not send
+  calendar data anywhere.</p>
+
+  <h2>Notifications and app lock</h2>
   <p>WristMarks schedules <strong>local</strong> notifications on your device only (daily wear reminder, service reminders).
-  Nothing is sent to a server.</p>
+  Nothing is sent to a server. The optional app lock uses Face ID, Touch ID or your passcode through iOS; the app never sees
+  your biometric data.</p>
 
-  <h2>Photos</h2>
-  <p>Photos you add are chosen through Apple's system photo picker and stored within the app's data (and your iCloud if sync is on).
-  They are not uploaded anywhere else.</p>
+  <h2>No tracking, no analytics</h2>
+  <p>WristMarks contains no advertising or analytics software and collects no data for tracking across apps or websites.</p>
 
-  <h2>No third-party tracking</h2>
-  <p>WristMarks contains no advertising or analytics SDKs and collects no data for tracking across apps or websites.</p>
+  <h2>Who receives data</h2>
+  <table>
+    <tr><th>Service</th><th>What for</th><th>What it receives</th></tr>
+    <tr><td>Anthropic</td><td>AI Watch Scan</td><td>The photo you scan</td></tr>
+    <tr><td>Microsoft Azure (EU)</td><td>Hosting the WristMarks server</td><td>The photo while a scan runs (not stored); wallet ID, purchase and scan records, logs</td></tr>
+    <tr><td>Apple</td><td>Purchases, iCloud Sync, iCloud Keychain</td><td>Your purchase with the wallet ID; your synced collection and the wallet ID, in your own iCloud</td></tr>
+    <tr><td>MET Norway</td><td>Weather</td><td>Approximate location</td></tr>
+  </table>
+  <p>We do not sell personal data and do not share it for advertising.</p>
 
-  <h2>Data retention &amp; deletion</h2>
-  <p>Your data remains until you delete individual items, use <strong>Settings → Delete All Data</strong>, or delete the app.
-  Turning off iCloud Sync stops syncing.</p>
+  <h2>Transfers outside the European Union</h2>
+  <p>Anthropic is based in the United States and stores data there. This transfer is covered by the European
+  Commission's standard contractual clauses, which are part of
+  <a href="https://www.anthropic.com/legal/data-processing-addendum">Anthropic's data processing terms</a>.</p>
+
+  <h2>Legal bases (GDPR)</h2>
+  <ul>
+    <li><strong>Your consent</strong> - AI Watch Scan and location for weather. You can withdraw it at any time.</li>
+    <li><strong>Performing our agreement with you</strong> - recording scan packs, counting scans and applying refunds.</li>
+    <li><strong>Our legitimate interest</strong> in keeping the service secure and working - server logs.</li>
+  </ul>
+
+  <h2>Data retention and deletion</h2>
+  <ul>
+    <li><strong>On your device:</strong> your data remains until you delete individual items, use
+    <strong>Settings → Delete All Data</strong>, or delete the app.</li>
+    <li><strong>Delete All Data</strong> removes all watches with their wear logs, notes, scores, service history and
+    service reminders (including their calendar entries). It keeps saved scans (Lookups), your settings, your wallet and
+    your own Anthropic key, if you saved one. To delete a Lookup for good, archive it and then use
+    <strong>Settings → Data → Archived Lookups → Delete Permanently</strong>.</li>
+    <li><strong>Deleting the app</strong> removes everything the app stored on the device. Two small items live in the
+    Keychain and stay there: the wallet ID, so that your remaining scans are not lost, and your own Anthropic key, if you
+    saved one. Remove that key first in <strong>Settings → AI Watch Scan → AI Provider</strong> if you do not want it kept.</li>
+    <li><strong>Only your own key is ever on your iPhone.</strong> The key WristMarks AI uses belongs to us. It stays on the
+    WristMarks server, is never stored in the app, and there is nothing for you to remove.</li>
+    <li><strong>iCloud Sync:</strong> turning it off stops syncing. What was already synced stays in your iCloud until
+    you delete it there.</li>
+    <li><strong>On the WristMarks server:</strong> scan records 7 days; logs up to 90 days; wallet and purchase records until
+    you ask us to delete them. So that remaining scans are not lost if the server fails, a daily backup of the wallet and
+    purchase records is kept in the same EU storage for up to 30 days. A deleted record therefore disappears from the
+    backups within 30 days. Backups do not contain scan records or photos.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>Under the GDPR you may ask for access to your personal data, for it to be corrected or deleted, for its processing to be
+  restricted, to receive a copy of it, and to object to processing. You may withdraw consent at any time. You may also
+  complain to a data protection authority - in Bulgaria the Commission for Personal Data Protection
+  (<a href="https://www.cpdp.bg/">cpdp.bg</a>), or the authority in your own country.</p>
+  <p>Write to <a href="mailto:tsvyatkobikov@gmail.com">tsvyatkobikov@gmail.com</a>. Because there are no accounts, the server
+  holds nothing that tells us who you are. To find your wallet we need your help: tell us the date and approximate time of one
+  of your scan-pack purchases and which pack it was (Apple's receipt shows this). We reply within one month.</p>
 
   <h2>Children</h2>
-  <p>WristMarks is not directed to children under 13 and does not knowingly collect their data.</p>
-
-  <h2>Third-party services</h2>
-  <p>MET Norway (weather forecasts) and optional private iCloud Sync (used as described above).</p>
+  <p>WristMarks is not directed to children and does not knowingly collect their data.</p>
 
   <h2>Changes</h2>
-  <p>We'll update this policy as needed and revise the date above. A future version may add an optional AI photo-recognition
-  feature; this policy will be updated to describe it before that ships.</p>
+  <p>We'll update this policy as needed and revise the date above. A change in how personal data is handled will be described
+  here before the app version that makes the change is released.</p>
 
   <h2>Contact</h2>
   <p>Questions about your privacy? Contact: <a href="mailto:tsvyatkobikov@gmail.com">tsvyatkobikov@gmail.com</a></p>

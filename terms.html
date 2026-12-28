@@ -12,6 +12,7 @@
   h1{ font:700 32px/1.2 Georgia,serif; margin:0 0 8px; }
   h2{ font:700 20px/1.3 Georgia,serif; margin:34px 0 8px; }
   p{ margin:0 0 16px; } .eff{ color:var(--dim); font-size:14px; }
+  ul{ margin:0 0 16px; padding-left:22px; } li{ margin:0 0 6px; }
   .lead{ font-size:18px; } .rule{ border:0; border-top:1px solid var(--line); margin:30px 0; }
   a{ color:var(--gold); } footer{ border-top:1px solid var(--line); color:var(--dim); font-size:14px; margin-top:38px; padding-top:20px; }
 </style>
@@ -19,29 +20,70 @@
 <body>
 <main>
   <h1>WristMarks - Terms of Use</h1>
-  <p class="eff">Effective: 18 October 2026</p>
-  <p class="lead">These terms apply to WristMarks, a free iOS app for cataloguing your watch collection.</p>
+  <p class="eff">Effective: 29 December 2026 - applies to WristMarks 2.0 and later. AI Watch Scan and scan packs arrive with version 2.0; if your version of the app does not have them yet, those sections do not apply to you.</p>
+  <p class="lead">These terms apply to WristMarks, an iOS app for cataloguing your watch collection. The app is free;
+  the optional AI Watch Scan can be paid for with scan packs.</p>
   <hr class="rule">
 
   <h2>App license</h2>
-  <p>WristMarks is licensed, not sold. Unless a custom agreement is shown in App Store Connect, use of the app is governed by
-  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard End User License Agreement</a>.</p>
+  <p>WristMarks is licensed, not sold. Use of the app is governed by
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard End User License Agreement</a>.
+  The terms below add to it for the parts that are specific to WristMarks.</p>
 
   <h2>Price and what is free</h2>
   <p>WristMarks is free to download. Your collection is never paywalled: adding watches, the number of watches, the details you
   record about them (specs, movement, bracelet or strap, photos, purchase price, notes), wear tracking and statistics, service
   records and maintenance reminders, export and iCloud Sync are free and will stay free.</p>
 
-  <h2>Optional AI features</h2>
-  <p>A future version may offer optional AI features that identify a watch from a photo or fill in its details automatically.
-  These are the only features WristMarks may charge for. You will be able to use them either by buying scan packs through
-  the App Store, or by entering your own AI-provider API key, in which case that provider bills you directly under its own terms.
-  Exact prices are shown in the app before you buy. These terms and the Privacy Policy will be updated before such features ship.</p>
+  <h2>AI Watch Scan</h2>
+  <p>AI Watch Scan identifies a watch from a photo and fills in its details. It is optional and is the only part of WristMarks
+  that can cost money. There are two ways to use it:</p>
+  <ul>
+    <li><strong>Scan packs</strong>, bought in the app through the App Store (see below). Pack scans run on WristMarks AI:
+    our server applies a watch-identification method written for WristMarks - how to read the dial, case, movement,
+    reference and production period - and confirms details with web searches. Nothing needs to be set up.</li>
+    <li><strong>Your own Anthropic API key</strong>, entered in Settings → AI Watch Scan → AI Provider. This route is free in
+    WristMarks; Anthropic bills you directly under its own terms, and you are responsible for your Anthropic account and key.
+    It uses a shorter, general instruction and web searches, without the WristMarks method, so its results can differ.</li>
+  </ul>
+  <p>Scan results are produced by an AI model and can be incomplete or wrong. We do not promise any level of accuracy on
+  either route. Results are a starting point, not an appraisal or an authentication, and a scan cannot tell you whether a
+  watch is genuine. Check the details yourself before relying on them, for example for insurance, a sale or a purchase.</p>
+  <p>Please scan photos of watches only, and only photos you are entitled to use.</p>
+
+  <h2>Scan packs</h2>
+  <ul>
+    <li><strong>What you buy.</strong> A pack adds a number of scans to your wallet. The packs and their prices are shown in the
+    app before you buy. A pack is a one-time purchase, not a subscription.</li>
+    <li><strong>What a scan is.</strong> One scan reads one watch photo. A scan is used when it starts.</li>
+    <li><strong>No expiry.</strong> Scans do not expire.</li>
+    <li><strong>Scans that fail.</strong> A scan that fails on our side is not counted. A scan that was interrupted is delivered
+    when you next open the app on the same device within 7 days, without being counted twice.</li>
+    <li><strong>Photos without a recognisable watch.</strong> A scan is meant for a photo of one watch. A scan is used even
+    when the photo does not show a watch, or when no brand can be read from it. As a courtesy, a scan that cannot name a
+    brand is given back up to 3 times in any 7 days (days are counted in UTC). After that it counts as a used scan.</li>
+    <li><strong>Fair-use limits.</strong> To keep the service available and to prevent misuse there are daily limits. After
+    10 scans in one day that fail because of the photo (for example, a photo the AI declines to analyse), scanning from
+    that wallet pauses until the next day. There is also a daily limit on scans across all users; if it is reached, scanning pauses until the next day and
+    no scan is counted.</li>
+    <li><strong>Your wallet.</strong> Scans are held in an anonymous wallet stored in your iCloud Keychain, so they are available
+    on your devices that share that keychain and after reinstalling. <strong>Restore Purchases</strong> on the Scan Packs
+    screen brings them back if they are missing. Scans cannot be transferred to another person or exchanged for money.</li>
+    <li><strong>Refunds.</strong> Purchases, billing and refunds are handled by Apple under its terms; ask for a refund at
+    <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. When Apple refunds a pack, its scans are removed
+    from your wallet. If some were already used, that number is owed and comes off your next pack. Results you already
+    received stay yours.</li>
+  </ul>
+  <p>Nothing in these terms limits the rights you have as a consumer under the law of your country.</p>
+
+  <h2>Availability</h2>
+  <p>AI Watch Scan depends on outside services and an internet connection, and may at times be slow or unavailable. We may
+  change how it works to keep it accurate and secure. If WristMarks AI ever has to be withdrawn, we will announce it in
+  advance, in an app update and on the <a href="support.html">Support</a> page, so that remaining scans can be used.</p>
 
   <h2>Purchases and updates</h2>
-  <p>Any in-app purchases, refunds, and billing are handled by Apple under its applicable terms; the developer never receives
-  your payment details. Future app updates may add or change features; any feature that changes how personal data is handled
-  will be described in the Privacy Policy before it ships.</p>
+  <p>The developer never receives your payment details. Future app updates may add or change features; any feature that changes
+  how personal data is handled will be described in the Privacy Policy before it ships.</p>
 
   <h2>Your data</h2>
   <p>You remain responsible for the information and photos you add to WristMarks. Please keep your own backups of anything important.

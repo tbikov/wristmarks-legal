@@ -33,13 +33,15 @@
 
   <hr class="rule">
 
-  <h2>Frequently asked</h2>
+  <h2>Your collection</h2>
 
   <p class="q">Where is my data stored?</p>
-  <p>Everything lives <strong>on your device</strong>. There are no accounts and no servers that hold your collection. See the <a href="./">Privacy Policy</a> for details.</p>
+  <p>Your collection lives <strong>on your device</strong>, or in your own private iCloud if you turn on iCloud Sync. There are
+  no accounts. Only the optional AI Watch Scan sends anything about a watch off your device: the one photo you scan. See the
+  <a href="./">Privacy Policy</a> for details.</p>
 
   <p class="q">Can I back up or move my collection?</p>
-  <p><strong>Settings → Data → Export &amp; Import</strong> exports your full collection (watches, wear logs, service records, notes, scores) as a CSV you can save or import on another device.</p>
+  <p><strong>Settings → Data → Export &amp; Import Data</strong> exports your collection (watches with their photos, wear logs, service records and reminders, notes, scores) as a CSV you can save or import on another device. Saved scans (Lookups) are not included.</p>
 
   <p class="q">How do I lock the app with Face ID / Touch ID?</p>
   <p><strong>Settings → Security</strong>. If biometrics fail, your device passcode works as a fallback.</p>
@@ -52,6 +54,54 @@
 
   <p class="q">Does WristMarks track me or show ads?</p>
   <p>No. No ads, no analytics, no tracking. Location is used only to show local weather and is never stored by the developer.</p>
+
+  <h2>AI Watch Scan and scan packs</h2>
+
+  <p class="q">What is AI Watch Scan?</p>
+  <p>Take or choose a photo of a watch and WristMarks fills in its brand, model, reference and specifications for you to check
+  and save. It is optional; everything else in the app is free and works without it.</p>
+
+  <p class="q">How do I get scans?</p>
+  <p><strong>Settings → AI Watch Scan → Get Scans</strong> (shown when WristMarks AI is the selected provider), or start a scan and the app offers the packs. A pack is a one-time
+  purchase through the App Store, not a subscription, and scans do not expire. If you have your own Anthropic API key you can
+  use that instead, at no charge from WristMarks: <strong>Settings → AI Watch Scan → AI Provider</strong>.</p>
+
+  <p class="q">I bought a pack but my scans are not showing.</p>
+  <p>Check your internet connection, then open the Scan Packs screen and tap <strong>Restore Purchases</strong>. If the scans
+  still do not appear, email me the date and time of the purchase and which pack it was.</p>
+
+  <p class="q">My scan failed or was interrupted. Did I lose a scan?</p>
+  <p>A scan that fails on our side is not counted. If the app was closed or the connection dropped while a scan was running,
+  open the app again on the same iPhone within 7 days: the result is delivered and the scan is not counted twice.</p>
+
+  <p class="q">I scanned a photo and no brand was found. Did it cost a scan?</p>
+  <p>A scan that cannot name a brand is given back, up to 3 times in any 7 days. After that it counts as a used scan, also
+  when the photo does not show a watch. For the best chance, use a sharp, well-lit photo of one watch with the dial visible.</p>
+
+  <p class="q">What is the difference between WristMarks AI and my own Anthropic key?</p>
+  <p>WristMarks AI (scan packs) needs no setup and uses a watch-identification method written for WristMarks. Your own key
+  costs nothing in WristMarks - Anthropic bills you directly - and sends the photo straight from your iPhone to Anthropic
+  with a shorter, general instruction, so results can differ. Neither route is guaranteed to be right.</p>
+
+  <p class="q">The scan got something wrong.</p>
+  <p>AI can be wrong, especially with rare references or unclear photos. Every field can be corrected when you add the watch to your collection, and at any time afterwards.
+  A sharp, well-lit photo of the dial gives the best result; for an exact reference, the case back or papers help.</p>
+
+  <p class="q">A photo from my library will not open.</p>
+  <p>If the photo is stored in iCloud, connect to the internet so iOS can download it, then try again. No scan is used.</p>
+
+  <p class="q">How do I get a refund?</p>
+  <p>Refunds are handled by Apple: <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>. When a pack is
+  refunded its scans are removed. If some were already used, that number comes off your next pack.</p>
+
+  <p class="q">I have a new iPhone. Where are my scans?</p>
+  <p>Scans are kept in an anonymous wallet in your iCloud Keychain. Sign in with the same Apple Account, make sure iCloud
+  Keychain is on, and tap <strong>Restore Purchases</strong> on the Scan Packs screen.</p>
+
+  <p class="q">What happens to my photo?</p>
+  <p>The photo you scan is sent to the AI service to be read. The WristMarks server does not store it, and it is not used to
+  train AI models. You can withdraw your permission in <strong>Settings → AI Watch Scan → Withdraw AI Consent</strong>, or switch AI Watch Scan off there. The
+  <a href="./">Privacy Policy</a> has the full description.</p>
 
   <footer>© 2026 WristMarks. · <a href="./">Privacy Policy</a> · <a href="terms.html">Terms</a></footer>
 </main>
